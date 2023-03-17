@@ -35,7 +35,7 @@ Nuestro gerente nos ha asignado un plan de mejora que debemos seguir, el cual de
 * Eliminar los decimales del número - Sergio
 * Dados tres coeficientes ejecutar la ecuación de segundo grado - Sergio
 
-# Normas a tener en cuanta : 
+# Normas a tener en cuenta : 
 * NO se desarrolla nunca sobre la rama master.
 * NO se desarrolla nunca sobre la rama dev.
 *  Cada desarrollo o mejora se debe hacer en una rama diferente
