@@ -40,5 +40,5 @@ Nuestro gerente nos ha asignado un plan de mejora que debemos seguir, el cual de
 * NO se desarrolla nunca sobre la rama dev.
 *  Cada desarrollo o mejora se debe hacer en una rama diferente
 *  Solo se hará “merge” una vez se haya finalizado el desarrollo de la mejora, cada bloque ENTERO. Para hacer merge con la rama principal, en GitHub tenemos que hacer un pull request (ver tutorial). Cuando se haga un pull request, el jefe tendrá que comprobar que funciona bien.
-*  Un único desarrollador se encargará de la parte de Decimales,mientras que dos trabajarán sobre la parte String y Numero .
+*  Un único desarrollador se encargará de la parte de Decimales,mientras que dos trabajarán sobre la parte String y Numero 
 *  Cada desarrollador recibirá una mejora del bloque de arrays, incluido el jefe de proyecto que deberá realizar una mejora de este bloque.
