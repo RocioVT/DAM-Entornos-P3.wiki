@@ -12,6 +12,8 @@ Nuestro gerente nos ha asignado un plan de mejora que debemos seguir, el cual de
 Por ejemplo : 
   Calcular máximo  - calcularMax.java
 
+Esto nos permite trabajar en una versión separada del código sin afectar la rama principal.
+
 ##  Array
 * Calcular máximo - Aurora
 * Calcular mínimo - Aitor
