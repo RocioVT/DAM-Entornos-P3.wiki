@@ -1,8 +1,12 @@
 
 ## Introducción
-En este documento encontrareis no solo nuestro plan de mejora asignado si no un recordatorio de normas de conducta que todos debemos seguir.
+En este equipo, nuestra meta es trabajar juntos para desarrollar proyectos de alta calidad, aprender y crecer juntos. Para ayudarnos a mantener nuestro enfoque y motivación, aquí hay algunos puntos importantes a recordar:
+## Compartir conocimientos
+Compartir conocimientos y recursos es una parte importante de nuestro equipo. Si descubres un recurso útil, compártelo con los demás miembros del equipo. Si tienes una solución a un problema, compártela con el equipo. Cuando compartimos conocimientos, todos aprendemos y nos beneficiamos.
 
 # Plan de mejora asignado :
+Nuestro gerente nos ha asignado un plan de mejora que debemos seguir, el cual dejo a continuación con los desarrolladores asignados.
+
 ##  Array
 * Calcular máximo - Aurora
 * Calcular mínimo - Aitor
@@ -31,7 +35,7 @@ En este documento encontrareis no solo nuestro plan de mejora asignado si no un 
 * Eliminar los decimales del número - Sergio
 * Dados tres coeficientes ejecutar la ecuación de segundo grado - Sergio
 
-# Normas 
+# Normas a tener en cuanta : 
 * NO se desarrolla nunca sobre la rama master.
 * NO se desarrolla nunca sobre la rama dev.
 *  Cada desarrollo o mejora se debe hacer en una rama diferente
