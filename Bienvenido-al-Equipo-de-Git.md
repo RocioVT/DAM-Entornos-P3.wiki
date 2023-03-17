@@ -6,9 +6,11 @@ Compartir conocimientos y recursos es una parte importante de nuestro equipo. Si
 
 # Plan de mejora asignado :
 Nuestro gerente nos ha asignado un plan de mejora que debemos seguir, el cual dejo a continuación con los desarrolladores asignados.
+
 **Recuerdo que cada rama que se cree debe ser a partir de la rama "dev" y debe llevar el nombre de la mejora asignada que será donde se desarrolle los métodos correspondientes **
+
 Por ejemplo : 
- Calcular máximo  - calcularMax.java
+  Calcular máximo  - calcularMax.java
 
 ##  Array
 * Calcular máximo - Aurora
