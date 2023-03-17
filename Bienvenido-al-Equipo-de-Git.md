@@ -1,6 +1,6 @@
 
 ## Introducción
-En este equipo, nuestra meta es trabajar juntos para desarrollar proyectos de alta calidad, aprender y crecer juntos. Para ayudarnos a mantener nuestro enfoque y motivación, aquí hay algunos puntos importantes a recordar:
+En este equipo, nuestra meta es trabajar juntos para desarrollar proyectos de alta calidad, aprender y crecer juntos. Para ayudarnos a mantener nuestro enfoque y motivación.
 ## Compartir conocimientos
 Compartir conocimientos y recursos es una parte importante de nuestro equipo. Si descubres un recurso útil, compártelo con los demás miembros del equipo. Si tienes una solución a un problema, compártela con el equipo. Cuando compartimos conocimientos, todos aprendemos y nos beneficiamos.
 
